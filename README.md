@@ -1,5 +1,8 @@
 # Big-Mart-Sales-Prediction
 
+## Updated by Danish Shaikh
+
+This project predicts Big Mart sales using Machine Learning and XGBoost.
 This project predicts the sales of products at different Big Mart outlets using Machine Learning. The goal is to help retailers estimate future sales based on product attributes and outlet information.
 
 🚀 Features
